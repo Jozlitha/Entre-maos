@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Lista de Agendamentos | Entre Mãos Terapias</title>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo_em.png" width="220" alt="Entre Mãos">
+            </a>
+        </div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="terapias.html">Terapias</a>
+            <a href="agendamento.html">Agendar</a>
+            <a href="lista-agendamentos.html">Agendamentos</a>
+        </div>
+    </div>
+
+    <div class="main">
+        <h1>Lista de Agendamentos</h1>
+        <p>Abaixo estão todos os pré-agendamentos recebidos pelo sistema.</p>
+
+        <div style="overflow-x: auto;">
+            <table class="tabela-agendamentos">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Celular</th>
+                        <th>Procedimento</th>
+                        <th>Data</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-agendamentos">
+                    <tr>
+                        <td colspan="6" style="text-align: center;">Carregando agendamentos...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Desenvolvido por Litha | © 2026 Lithas Tecnologias</p>
+    </div>
+
+    <!-- Biblioteca do Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>

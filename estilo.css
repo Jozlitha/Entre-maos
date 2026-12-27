@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFAF2;
+    color: #585D3D;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: #b8c9b3;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.logo img {
+    max-width: 220px;
+    height: auto;
+}
+
+.menu {
+    margin-top: 12px;
+}
+
+.menu a {
+    display: inline-block;
+    color: #866ebe;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 0 8px;
+    padding: 8px 16px;
+    border-bottom: 4px solid #D4DFD1;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #D4DFD1;
+    color: #95ad8e;
+}
+
+.main {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    flex: 1;
+}
+
+.main h1 {
+    font-size: 26px;
+    color: #a88aed;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #a88aed80;
+}
+
+.main h3 {
+    font-size: 18px;
+    color: #a88aed;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.main p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    text-align: justify;
+    color: #866ebe;
+}
+
+.terapia {
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 2px solid #a88aed80;
+    border-radius: 15px;
+    background-color: #fff;
+}
+
+.terapia ul {
+    margin: 12px 0 15px 20px;
+    color: #866ebe;
+    line-height: 1.5;
+}
+
+.agenda {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.agenda a, .btn {
+    display: inline-block;
+    color: #866ebe;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px 18px;
+    border-bottom: 4px solid #AFA3BF;
+    border-radius: 10px;
+    background-color: #fffbf2;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.agenda a:hover, .btn:hover {
+    background-color: #cdb4db;
+    color: #f0e5f5;
+}
+
+.agendar {
+    padding: 25px;
+    border: 2px solid #a88aed80;
+    border-radius: 15px;
+    background-color: #fff;
+}
+
+.agendar form p {
+    margin: 16px 0;
+}
+
+.agendar label {
+    display: block;
+    color: #866ebe;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.agendar input,
+.agendar select,
+.agendar textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #a88aed80;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.agendar button {
+    margin-top: 10px;
+    padding: 12px 28px;
+    color: #866ebe;
+    background-color: #fffbf2;
+    border: none;
+    border-bottom: 4px solid #afa3bf;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.agendar button:hover {
+    background-color: #cdb4db;
+    color: #f0e5f5;
+}
+
+.mensagem {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    display: none;
+}
+
+.mensagem.sucesso {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.mensagem.erro {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.footer {
+    background-color: #b8c9b3;
+    color: #a88aed;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+/* Tabela de agendamentos */
+.tabela-agendamentos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.tabela-agendamentos th,
+.tabela-agendamentos td {
+    border: 1px solid #a88aed80;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabela-agendamentos th {
+    background-color: #b8c9b3;
+    color: #585D3D;
+}
+
+.tabela-agendamentos tr:nth-child(even) {
+    background-color: #f9f5ff;
+}
